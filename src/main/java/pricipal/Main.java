@@ -1,10 +1,10 @@
-package Main;
+package pricipal;
 
 import java.util.Scanner;
 import model.Empresa;
 import model.Restaurante;
 
-public class main {
+public class Main {
     
     public static void main(String[]args){
         
@@ -12,9 +12,9 @@ public class main {
         
         Restaurante restaurante = new Restaurante();
         
-        /*empresa.ler();
+        empresa.ler();
         
-        empresa.imprimir();*/
+        empresa.imprimir();
         
         restaurante.ler();
         
